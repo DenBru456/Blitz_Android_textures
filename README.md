@@ -1,17 +1,15 @@
 **ASTC OpenGL ES 3**  
-4x4 - lowest  quality  
-8x8 - best mix  
-12x12-  highest
+8x5 Unorm Linear - **ANM/NM/MISC/RM/MASK**  
+8x8 Unorm sRGB - **BC**  
+6x6 Unorm Linear - **CM/NM/Non pbr color texture**  
+A8 Unorm Linear - **CM(normal way) and in theory MISC without emissive**
 
 **name.hd.astc.pvr** - single resolution  
 **name.astc.pvr** - same or lower res + full mip mapping  
 
-UNorm linear - non pbr  
-UNorm srgb(name_BC) - pbr  
-
 -----------------------------  
 
-**BC** - convert to TGA then in [PVRTexTool](https://developer.imaginationtech.com/solutions/) to astc srgb   
+**BC** - convert to TGA then in [PVRTexTool](https://developer.imaginationtech.com/solutions/)  
 If you can't open BC then use Nvidia Texture Tools to convert it to TGA  
 
 -----------------------------  
