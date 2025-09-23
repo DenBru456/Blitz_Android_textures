@@ -5,12 +5,13 @@
 A8 Unorm Linear - **CM(normal way) and in theory MISC without emissive**
 
 **name.hd.astc.pvr** - single resolution  
-**name.astc.pvr** - same or lower res + full mip mapping  
+**name.astc.pvr** - hd res/2 + full mip mapping  
 
 -----------------------------  
 
 **BC** - convert to TGA then in [PVRTexTool](https://developer.imaginationtech.com/solutions/)  
 If you can't open BC then use Nvidia Texture Tools to convert it to TGA  
+If PVRTT still shows "red" colored texture then either download 5.1 version or convert it to tga  
 
 -----------------------------  
 
