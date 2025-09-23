@@ -6,6 +6,7 @@ A8 Unorm Linear - **CM(normal way) and in theory MISC without emissive**
 
 **name.hd.astc.pvr** - single resolution  
 **name.astc.pvr** - hd res/2 + full mip mapping  
+You can just use name.astc with og res but please think about weak devices   
 
 -----------------------------  
 
